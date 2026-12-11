@@ -1,0 +1,14 @@
+timestamp,candidate_id,action,field,old_value,new_value,details
+2026-12-06T22:40:37,102,Candidate-approved correction,email,anjali123,Anjali123@gmail.com,Updated only after candidate confirmation
+2026-12-06T22:40:38,102,Candidate-approved correction,phone,98765432101,9867452312,Updated only after candidate confirmation
+2026-12-06T22:40:38,102,Candidate-approved correction,address,,"Kollam,Kerala",Updated only after candidate confirmation
+2026-12-06T23:14:00,104,Candidate-approved correction,name,,Manu,Updated only after candidate confirmation
+2026-12-06T23:17:58,2,Candidate lookup failed,,,,No matching candidate ID
+2026-12-07T14:45:01,999,Candidate lookup failed,,,,No matching candidate ID
+2026-12-07T15:21:17,104,Candidate-approved correction,name,,Veena v,Updated only after candidate confirmation
+2026-12-07T15:23:14,104,Candidate-approved correction,name,,Veena v k,Updated only after candidate confirmation
+2026-12-07T15:28:36,104,Candidate-approved correction,name,,Meera,Updated only after candidate confirmation
+2026-12-07T15:40:35,104,Candidate-approved correction,name,,Meera Mohan,Updated only after candidate confirmation
+2026-12-07T15:42:58,104,Candidate-approved correction,name,,Meera g,Updated only after candidate confirmation
+2026-12-07T16:04:56,104,Candidate-approved correction,name,,Meera G k,Updated only after candidate confirmation
+2026-12-07T16:06:35,104,Candidate-approved correction,name,,Meera G K,Updated only after candidate confirmation

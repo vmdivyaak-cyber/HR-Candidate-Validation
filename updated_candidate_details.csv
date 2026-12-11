@@ -1,0 +1,5 @@
+candidate_id,name,email,phone,address,Name_Status,Email_Status,Phone_Status,Address_Status,Email_Duplicate,Phone_Duplicate
+101,Rahul Kumar,rahul@gmail.com,9876543210,"Kochi, Kerala",Valid,Valid,Valid,Valid,False,False
+102,Anjali,anjali123,98765432101,,Valid,Invalid,Invalid,Missing,False,False
+103,Arun Nair,arun@gmail.com,9876543211,"Trivandrum, Kerala",Valid,Valid,Valid,Valid,False,False
+104,Meera G K,meera@gmail.com,9876543212,"Kollam, Kerala",Valid,Valid,Valid,Valid,False,False

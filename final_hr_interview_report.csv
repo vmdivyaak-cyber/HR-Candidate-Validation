@@ -1,0 +1,5 @@
+Candidate_ID,Candidate_Name,Email_Status,Phone_Status,Address_Status,HR_Status
+101,Rahul Kumar,Valid,Valid,Valid,Ready for HR interview (basic checks passed)
+102,Anjali,Invalid,Invalid,Missing,Details need attention: email: Invalid; phone: Invalid; address: Missing
+103,Arun Nair,Valid,Valid,Valid,Ready for HR interview (basic checks passed)
+104,Meera G K,Valid,Valid,Valid,Ready for HR interview (basic checks passed)
